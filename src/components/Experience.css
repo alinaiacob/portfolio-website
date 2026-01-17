@@ -1,0 +1,47 @@
+#experience{
+    display: flex;
+    flex-direction: column;
+}
+.experience-title{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom:1px solid #ff69b4;
+}
+#experience h2{
+    text-align: center;
+    font-size:30px;
+}
+#experience p{
+    text-align: center;
+}
+.experience-workspace{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap:20px;
+    margin-top:30px;
+}
+.experience-workspace h3{
+    text-align: center;
+}
+.experience-workspace-el{
+    box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+    border-radius:30px;
+}
+.experience-workspace-el .elements{
+    display:flex;
+    flex-direction: column;
+}
+.experience-workspace-el .elements .elem{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    transition:1.5s all ease-in-out;
+}
+.experience-workspace-el .elements .elem img{
+    width: 20px;
+    margin-right:10px;
+}
+.experience-workspace-el .elements .elem:hover{
+transform: scale(1.09);
+}
