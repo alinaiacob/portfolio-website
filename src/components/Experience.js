@@ -14,8 +14,8 @@ const Experience = () => {
         duration: 2,
         scrollTrigger: {
           trigger: boxRef.current,
-          start: "top 90%",   // când elementul atinge 80% din viewport
-          end: "top 30%",
+          start: "top 40%",   // când elementul atinge 80% din viewport
+          end: "top 90%",
           scrub: true         // animatia se leagă de scroll
         }
       });

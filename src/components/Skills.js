@@ -1,7 +1,11 @@
 import React from "react";
 import "./Skills.css"
+import { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 
 const Skills = () => {
+    const ref = useRef(null);
+    const isInView = useInView(ref, { once: true, margin: "-100px" });
     return (
         <section id="skills" className="section">
             <h2>Skills</h2>
@@ -17,7 +21,11 @@ const Skills = () => {
                 
                     <p>I analyze, structure, and visualize data to support informed decision-making, using a mix of business-oriented and technical tools.</p>
                     <div className="skills-category">
-                    <div>
+                    
+                     <motion.div className="skill"
+                    
+                    
+                   >
                         <h4>Excel </h4>
                         <p>I use Excel as an analysis tool, not just a spreadsheet.</p>
                         <ul>
@@ -25,10 +33,10 @@ const Skills = () => {
                             <li>Pivot tables, calculated fields, and advanced formulas</li>
                             <li>Clear, business-friendly charts and summaries</li>
                         </ul>
-                    </div>
+                    </motion.div>
+                    
                    
-                   
-                    <div>
+                    <motion.div className="skill">
                         <h4>Python</h4>
                         <p>I use Python to automate analysis and go beyond what spreadsheets can handle.</p>
                         <ul>
@@ -38,14 +46,14 @@ const Skills = () => {
                             <li>Backend APIs for data services built with FastAPI</li>
                         </ul>
                        
-                    </div>
-                    <div>
+                    </motion.div>
+                    <motion.div className="skill">
                         <h4>SQL</h4>
                         <p>I work comfortably with relational databases and reporting tools.</p>
                        <li>Writing complex SQL queries for data extraction and analysis</li>
                        <li>Experience with CTEs, stored procedures, and functions</li>
                        <li>Building reports using Microsoft SQL Server Reporting Services (SSRS)</li>
-                    </div>
+                    </motion.div>
                     </div>
                 </div>
                 <div className="skills-component">

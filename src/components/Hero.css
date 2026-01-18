@@ -1,0 +1,40 @@
+#hero{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    width:100%;
+    border-radius:20px;
+}
+.hero-title, .hero-subtitle{
+    text-align: center;
+}
+.decoration-circle img{
+    width:500px;
+    object-fit: contain;
+    border-radius:20px;
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    transition:1.5s all ease-in-out;
+}
+.decoration-circle img:hover{
+    transform:scale(1.09);
+}
+.hero-buttons{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-buttons a{
+    text-decoration: none;
+    color:black;
+    margin:20px;
+    border:1px solid #ff69b4;
+    border-radius:20px;
+    font-weight:bold;
+    padding:5px 20px;
+    transition: 1.5s all ease-in-out;
+}
+
+    .hero-buttons a:hover{
+        box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    }

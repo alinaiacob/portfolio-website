@@ -19,7 +19,9 @@ const Hero = () => {
         </div>
       </div>
       <div className="hero-decoration">
-        <div className="decoration-circle"></div>
+        <div className="decoration-circle">
+          <img src="gallery/first-img.jpg"/>
+        </div>
       </div>
     </section>
   );
